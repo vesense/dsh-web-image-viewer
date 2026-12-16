@@ -83,6 +83,7 @@ flowchart TD
 | [`cordis.patch.yml`](cordis.patch.yml) | Bundle entry, default config, and the plugin row. |
 | [`locale/`](locale) | Plugin Manager display text (English and Chinese). |
 | [`icon.svg`](icon.svg) | Original plugin icon. |
+| [`assets/icon-180.png`](assets/icon-180.png) | Raster storefront icon used by plugin market indexes. |
 | [`test/extract.test.mjs`](test/extract.test.mjs) | `node:test` coverage for the extraction helpers. |
 | [`.github/workflows/test.yml`](.github/workflows/test.yml) | CI: syntax checks and unit tests. |
 

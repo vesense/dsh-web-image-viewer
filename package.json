@@ -41,7 +41,8 @@
     "CHANGELOG.md",
     "CONTRIBUTING.md",
     "LICENSE",
-    "icon.svg"
+    "icon.svg",
+    "assets"
   ],
   "scripts": {
     "check": "node --check index.js && node --check lib/extract.js && node --test test/extract.test.mjs",

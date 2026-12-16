@@ -83,6 +83,7 @@ flowchart TD
 | [`cordis.patch.yml`](cordis.patch.yml) | bundle 入口、默认配置、插件行。 |
 | [`locale/`](locale) | 插件管理页的中英文显示文案。 |
 | [`icon.svg`](icon.svg) | 原创插件图标。 |
+| [`assets/icon-180.png`](assets/icon-180.png) | 供插件市场索引展示的位图图标。 |
 | [`test/extract.test.mjs`](test/extract.test.mjs) | 针对提取函数的 `node:test` 测试。 |
 | [`.github/workflows/test.yml`](.github/workflows/test.yml) | CI：语法检查与单元测试。 |
 
