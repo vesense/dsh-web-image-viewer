@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "网页图片查看",
+    "description": "自动抓取 web_fetch 页面中的主要图片，随工具结果一起附给模型查看，并提示助手在回答中直接呈现相关图片。同时提供 view_page_images 工具和 web-image-viewer skill；可配置图片数量、最小边长、下载大小与超时。"
+  }
+}

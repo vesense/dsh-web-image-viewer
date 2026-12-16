@@ -1,0 +1,9 @@
+- insert:
+    - id: web-image-viewer
+      name: dsh-web-image-viewer
+      config:
+        maxImages: 3
+        maxCandidates: 24
+        minSide: 120
+        maxDownloadBytes: 8388608
+        timeoutMs: 6000

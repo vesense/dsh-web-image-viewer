@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Web image viewer",
+    "description": "Automatically downloads the main images from web_fetch pages, attaches them to the result so the agent can see them, and tells the agent to show relevant pictures inline. Adds the view_page_images tool and the web-image-viewer skill. Tunable image count, minimum side, download size, and timeout."
+  }
+}
